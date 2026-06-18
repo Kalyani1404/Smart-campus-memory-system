@@ -1,0 +1,213 @@
+/* =========================================
+   🌌 LOGIN PAGE BACKGROUND
+========================================= */
+
+.login-page {
+  height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #111827,
+    #1e293b,
+    #312e81
+  );
+
+  font-family: "Poppins", sans-serif;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating glow effects */
+.login-page::before,
+.login-page::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+
+  border-radius: 50%;
+
+  background: rgba(139, 92, 246, 0.25);
+  filter: blur(80px);
+
+  z-index: 0;
+}
+
+.login-page::before {
+  top: -80px;
+  left: -80px;
+}
+
+.login-page::after {
+  bottom: -80px;
+  right: -80px;
+  background: rgba(6, 182, 212, 0.25);
+}
+
+/* =========================================
+   🔐 LOGIN CARD (GLASS EFFECT)
+========================================= */
+
+.login-card {
+  width: 340px;
+  padding: 35px 30px;
+
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+
+  text-align: center;
+
+  color: white;
+
+  position: relative;
+  z-index: 2;
+
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+.login-card h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+
+  background: linear-gradient(
+    90deg,
+    #06b6d4,
+    #8b5cf6
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subtitle */
+.login-card p {
+  font-size: 13px;
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+/* =========================================
+   📩 INPUT FIELDS
+========================================= */
+
+.login-card input {
+  width: 90%;
+  padding: 12px 14px;
+
+  margin: 10px 0;
+
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  color: white;
+
+  font-size: 14px;
+
+  transition: 0.3s ease;
+}
+
+/* Focus effect */
+.login-card input:focus {
+  border-color: #06b6d4;
+
+  box-shadow: 0 0 12px rgba(6, 182, 212, 0.3);
+
+  transform: scale(1.02);
+}
+
+/* Placeholder */
+.login-card input::placeholder {
+  color: #94a3b8;
+}
+
+/* =========================================
+   🚀 LOGIN BUTTON
+========================================= */
+
+.login-card button {
+  width: 95%;
+  padding: 12px;
+
+  margin-top: 15px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #06b6d4,
+    #8b5cf6
+  );
+
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Hover */
+.login-card button:hover {
+  transform: translateY(-3px) scale(1.03);
+
+  box-shadow: 0 10px 25px rgba(6, 182, 212, 0.4);
+}
+
+/* Active click */
+.login-card button:active {
+  transform: scale(0.97);
+}
+
+/* =========================================
+   ✨ ANIMATION
+========================================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   📱 RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+  .login-card {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .login-card h2 {
+    font-size: 22px;
+  }
+}

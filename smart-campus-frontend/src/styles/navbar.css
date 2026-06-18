@@ -1,0 +1,124 @@
+/* ===================================
+   NAVBAR
+=================================== */
+
+.navbar {
+
+  height: 75px;
+
+  padding: 0 45px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background: #0f172a;
+
+  color: white;
+
+  box-shadow:
+    0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+
+.logo {
+
+  font-size: 30px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  color: white;
+}
+
+/* RIGHT SIDE */
+
+.nav-links {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+}
+
+/* LINKS */
+
+.nav-links a {
+
+  text-decoration: none;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 500;
+
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+
+  color: #38bdf8;
+}
+
+/* BUTTON COMMON */
+
+.profile-btn,
+.logout-btn {
+
+  border: none;
+
+  padding: 10px 18px;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+/* PROFILE */
+
+.profile-btn {
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  color: white;
+}
+
+.profile-btn:hover {
+
+  transform: translateY(-2px);
+
+  opacity: 0.9;
+}
+
+/* LOGOUT */
+
+.logout-btn {
+
+  background: crimson;
+
+  color: white;
+}
+
+.logout-btn:hover {
+
+  background: red;
+
+  transform: translateY(-2px);
+}

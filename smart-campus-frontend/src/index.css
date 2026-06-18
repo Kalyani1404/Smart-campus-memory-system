@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #f6f9fc, #e0eafc);
+}
+
+* {
+  box-sizing: border-box;
+}
